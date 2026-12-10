@@ -3,7 +3,7 @@ import { Component, OnInit, ViewChild } from '@angular/core';
 //
 import { MatTableDataSource } from '@angular/material/table';
 import { ServicesService } from 'src/app/services/services.service';
-import { MatPaginator } from '@angular/material';
+import { MatPaginator } from '@angular/material/paginator';
 
 export interface ProductsInterface {
   name: string;
@@ -24,6 +24,7 @@ const ELEMENT_DATA: ProductsInterface[] = [
 ];
 
 @Component({
+  standalone: false,
   selector: 'app-home',
   templateUrl: './home.component.html',
   styleUrls: ['./home.component.scss']
